@@ -1,0 +1,26 @@
+@import "variables";
+
+body {
+  font-family: $font-family-base;
+}
+
+.main-header .navbar-brand {
+  font-weight: 600;
+}
+
+.how-to-list li {
+  margin-bottom: 0.5rem;
+}
+
+.artisan-card {
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.artisan-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.star-rating {
+  color: #f5b301;
+}
